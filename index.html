@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html class="no-js wf-loading is-en" lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Ayush | Portfolio</title>
+    <link rel="icon" href="./assets/images/avatar.png">
+    <link rel="stylesheet" href="./css/index.css">
+    <script>
+        var ua = (navigator.userAgent || navigator.vendor || window.opera).toLowerCase();
+        document.documentElement.className += /(iPad|iPhone|Android)/i.test(ua) ? ' is-mobile' : ' is-desktop';
+        document.documentElement.className = document.documentElement.className.replace('no-js', 'js');
+    </script>
+    <script defer src="./js/TweenLite.js"></script>
+    <script defer src="./js/three.r112.js"></script>
+    <script defer src="./js/index.js"></script>
+    <!-- Analytics removed -->
+</head>
+
+<body>
+    <!-- Header -->
+    <header id="header" class="font-subheader cache">
+        <div id="header-content">
+            <!-- Site Name -->
+            <a aria-label="homepage" id="header-logo" data-has-parsed="true">Ayush</a>
+            <!-- Navigation Menu -->
+            <ul id="header-menu" class="nav">
+                <!-- From top to bottom corresponds to right to left -->
+                <li class="header-menu-item header-item">
+                    <a target="_blank" href="https://www.linkedin.com/in/ayush-chaudhary-7b2a32304/" data-has-parsed="true">
+                        <div class="header-menu-item-mask">LinkedIn</div>
+                    </a>
+                </li>
+                <li class="header-menu-item header-item">
+                    <a target="_blank" href="https://github.com/Ayush74559" data-has-parsed="true">
+                        <div class="header-menu-item-mask">GitHub</div>
+                    </a>
+                </li>
+            </ul>
+        </div>
+        <div id="header-menu-btn"></div>
+    </header>
+    <!-- Canvas -->
+    <canvas id="canvas"></canvas>
+    <!-- Main Body -->
+    <div id="app">
+        <div id="main" data-scroll-tooltip="Scroll to begin">
+            <div id="main-scroll">
+                <div id="page-container">
+                    <main id="about" class="page is-about" data-id="about" data-page-id="about" data-url="about"
+                        data-title="BCA Student & Full Stack Developer">
+                        <!-- Section 1 -->
+                        <section id="about-hero" class="hero is-full">
+                            <div id="about-hero-context" class="hero-context flex-vertical">
+                                <div class="hero-inner"
+                                    style="transform: translate3d(0px, 0px, 0px); opacity: 1; visibility: visible;">
+                                    <h1 id="about-hero-title" class="hero-title flex-vertical"
+                                        style="visibility: visible;">
+                                        Hi, I am Ayush
+                                    </h1>
+                                    <h4 id="about-hero-desc" class="hero-desc flex-vertical"
+                                        style="visibility: visible;">
+                                    </h4>
+                                </div>
+                            </div>
+                        </section>
+                        <!-- Section 2 -->
+                        <section id="about-blog" class="is-full margin-bottom-full">
+                            <div id="about-blog-context" class="sec-context flex-vertical">
+                                <div class="sec-context-inner is-right darker-bg" style="opacity: 0;">
+                                    <h3 id="about-blog-title" class="about-sec-title font-header"></h3>
+                                    <h4 id="about-blog-subtitle" class="about-sec-subtitle font-header">ABOUT ME</h4>
+                                    <div id="about-blog-desc" class="about-sec-desc">
+                                        I am a BCA student specializing in Cloud & Security. I build modern web applications, AI tools, and creative digital experiences.
+                                        <br>
+                                        <br>
+                                        <b>"My Goal"</b> To achieve a high-paying product-based role and create scalable tech products.
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                        <!-- Section 3 -->
+                        <section id="about-services" class="is-full">
+                            <div id="about-services-context" class="sec-context flex-vertical">
+                                <div class="sec-context-inner is-right darker-bg" style="opacity: 0;">
+                                    <h3 id="about-services-title" class="about-sec-subtitle">Frontend | Backend | AI | Creative</h3>
+                                    <h4 id="about-services-subtitle" class="about-sec-title font-header"></h4>
+                                    <div id="about-services-items"></div>
+                                    <div id="about-services-items"></div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <div class="is-full"></div>
+                    </main>
+                </div>
+
+                <div id="featured">
+                    <div id="featured-context" class="sec-context">
+                        <div class="sec-context-inner">
+                            <h3 id="featured-title" class="sec-title font-header split-line-up-effect">
+                                <div class="split-line" style="width: 400px; height: 103px;">
+                                    <div class="split-line-inner" style="transform: translate3d(0px, 105%, 0px);">Projects & Skills
+                                    </div>
+                                </div><br>
+                            </h3>
+                            <div id="featured-desc" class="sec-desc font-bold split-line-up-effect"
+                                style="margin: 0 0 50px 0;">
+                                Frontend: HTML, CSS, JS, React, Tailwind | Backend: Node.js, FastAPI<br>AI: Python, OpenAI | Creative: After Effects, Premiere Pro
+                            </div>
+                        </div>
+                        <div id="featured-items-container" style="transform: skewY(0deg) translateZ(0px);">
+
+                            <div class="featured-item" data-id="img-1" style="display: block;">
+                                 <a class="featured-item-link" target="_blank"
+                                    href="https://events-website-sepia.vercel.app/" data-has-parsed="true">
+                                    <div class="featured-item-image"
+                                        style="border-radius: 25px; height: 505px; transform: translate(0px, 10vh) scale3d(1, 1.6, 1);background-image:url(./assets/images/event.png);background-size: cover;background-position: center; ">
+                                        <div class="featured-item-image-inner"></div>
+                                    </div>
+                                    <div class="featured-item-context is-white-content" data-base-color="#00f"
+                                        data-has-parsed="true"
+                                        style="transform: translate(20px, 0vh) scale3d(1.6, 1, 1);">
+                                        <div class="featured-item-desc font-header-bold split-line-mask-effect">
+                                            Event Hub
+                                        </div>
+                                        <div class="featured-item-client split-line-mask-effect">
+                                            A platform for discovering and managing events.
+                                        </div>
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 8 8">
+                                            <polygon
+                                                points="6.767 0.603 6.767 5.897 0.871 0 0 0.872 5.894 6.767 0.605 6.767 0.605 8 8 8 8 0.603 6.767 0.603">
+                                            </polygon>
+                                        </svg>
+                                    </div>
+                                </a>
+                            </div>
+
+                            <div class="featured-item" data-id="img-2" style="display: block;">
+                                 <a class="featured-item-link" target="_blank" href="https://www.saraswatisolarpower.app/"
+                                    data-has-parsed="true">
+                                    <div class="featured-item-image"
+                                        style="border-radius: 25px; height: 505px; transform: translate(0px, 10vh) scale3d(1, 1.6, 1);background-image:url(./assets/images/solar.png);background-size: cover;background-position: center;">
+                                        <div class="featured-item-image-inner"></div>
+                                    </div>
+                                    <div class="featured-item-context is-white-content" data-base-color="#00f"
+                                        data-has-parsed="true"
+                                        style="transform: translate(20px, 0vh) scale3d(1.6, 1, 1);background:url() cover center">
+                                        <div class="featured-item-desc font-header-bold split-line-mask-effect">
+                                            Saraswati Solar Power Solution
+                                        </div>
+                                        <div class="featured-item-client split-line-mask-effect">
+                                            Sustainable solar energy solutions and installations.
+                                        </div>
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 8 8">
+                                            <polygon
+                                                points="6.767 0.603 6.767 5.897 0.871 0 0 0.872 5.894 6.767 0.605 6.767 0.605 8 8 8 8 0.603 6.767 0.603">
+                                            </polygon>
+                                        </svg>
+                                    </div>
+                                </a>
+                            </div>
+                            
+                            <div class="featured-item" data-id="img-4" style="display: block;">
+                                <a class="featured-item-link" target="_blank"
+                                    href="https://code-craft-fawn-five.vercel.app/" data-has-parsed="true">
+                                    <div class="featured-item-image"
+                                        style="border-radius: 25px; height: 505px; transform: translate(0px, 10vh) scale3d(1, 1.6, 1);background-image:url(./assets/images/codecrafter.png);background-size: cover;background-position: center;">
+                                        <div class="featured-item-image-inner"></div>
+                                    </div>
+                                    <div class="featured-item-context is-white-content" data-base-color="#00f"
+                                        data-has-parsed="true"
+                                        style="transform: translate(20px, 0vh) scale3d(1.6, 1, 1);">
+                                        <div class="featured-item-desc font-header-bold split-line-mask-effect">
+                                            Code-Craft
+                                        </div>
+                                        <div class="featured-item-client split-line-mask-effect">
+                                            Built using React and Tailwind
+                                        </div>
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 8 8">
+                                            <polygon
+                                                points="6.767 0.603 6.767 5.897 0.871 0 0 0.872 5.894 6.767 0.605 6.767 0.605 8 8 8 8 0.603 6.767 0.603">
+                                            </polygon>
+                                        </svg>
+                                    </div>
+                                </a>
+                            </div>
+                            
+                            <div class="featured-item" data-id="img-3" style="display: block;">
+                                <a class="featured-item-link" target="_blank"
+                                    href="#"
+                                    data-has-parsed="true">
+                                    <div class="featured-item-image"
+                                        style="border-radius: 25px; height: 505px; transform: translate(0px, 10vh) scale3d(1, 1.6, 1);background-image:url(./assets/images/github_profile.png);background-size: cover;background-position: center;">
+                                        <div class="featured-item-image-inner"></div>
+                                    </div>
+                                    <div class="featured-item-context is-white-content" data-base-color="#00f"
+                                        data-has-parsed="true"
+                                        style="transform: translate(20px, 0vh) scale3d(1.6, 1, 1);">
+                                        <div class="featured-item-desc font-header-bold split-line-mask-effect">
+                                            Experience
+                                        </div>
+                                        <div class="featured-item-client split-line-mask-effect">
+                                            Freelance Video Editor & Web Developer
+                                        </div>
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 8 8">
+                                            <polygon
+                                                points="6.767 0.603 6.767 5.897 0.871 0 0 0.872 5.894 6.767 0.605 6.767 0.605 8 8 8 8 0.603 6.767 0.603">
+                                            </polygon>
+                                        </svg>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Contact Info -->
+                <div id="contact">
+                    <div id="contact-main">
+                        <div id="contact-context" class="sec-context flex-vertical">
+                            <div class="sec-context-inner darker-bg is-left"
+                                style="transform: translate3d(0px, -505.8px, 0px); opacity: 0;">
+                                <h4 id="contact-title">Contact Me 😃</h4>
+                                <div id="contact-desc">Let's build something amazing together🔥</div>
+                                <div id="contact-columns">
+                                    <div class="contact-column">
+                                        <div class="contact-column-title font-bold"></div>
+                                        <ul class="nav">
+                                            <li class="contact-column-item"><a
+                                                    href="mailto:Aayush1628jaat@gmail.com">Email: Aayush1628jaat@gmail.com</a>
+                                            </li><br>
+                                            <li class="contact-column-item">
+                                                <a href="https://github.com/Ayush74559">GitHub: https://github.com/Ayush74559</a>
+                                            </li><br>
+                                            <li class="contact-column-item">
+                                                <a href="https://www.linkedin.com/in/ayush-chaudhary-7b2a32304/">LinkedIn: https://www.linkedin.com/in/ayush-chaudhary-7b2a32304/</a>
+                                            </li><br>
+                                            <li class="contact-column-item">
+                                                <a>Role: BCA Student | Full Stack Developer | AI Builder</a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="clear-fix"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Right Scrollbar -->
+    <div id="main-scrollbar" style="display: block;">
+        <div id="main-scrollbar-indicator" style="height: 80.8985px; transform: translate3d(0px, 0px, 0px);"></div>
+    </div>
+    </div>
+    <!-- Indicator -->
+    <div id="main-scroll-indicator" style="opacity: 1;">
+        <div id="main-scroll-indicator-text">Scroll to view more</div>
+        <div id="main-scroll-indicator-arrow-container">
+            <svg xmlns="http://www.w3.org/2000/svg" width="5" height="40" viewBox="0 0 5 40">
+                <path d="M0,40V0H1V35H5Z"></path>
+            </svg>
+        </div>
+    </div>
+    <!-- Music Button -->
+    <a id="snd-btn" class="cache"></a>
+    <!-- Music Icon -->
+    <div id="preloader" class="cache" data-gesture="Click anywhere to begin">
+        <canvas id="preloader-canvas"></canvas>
+    </div>
+    <!-- Mouse Tracking -->
+    <div id="cursor-follow" class="font-bold"></div>
+</body>
+
+</html>
